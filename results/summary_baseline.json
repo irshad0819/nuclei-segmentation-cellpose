@@ -1,0 +1,20 @@
+{
+  "method": "baseline",
+  "images": 50,
+  "AP@0.5": 0.802,
+  "AP@0.75": 0.691,
+  "AP@0.9": 0.383,
+  "merges_per_image": 4.59,
+  "splits_per_image": 1.18,
+  "true_G2_%": 18.0,
+  "measured_G2_%": 19.2,
+  "G2_calls_that_are_merges_%": 9.5,
+  "true_G2_cells": 800,
+  "fake_G2_added_by_merges": 79,
+  "real_G2_lost_to_splits": 22,
+  "real_G2_lost_to_splits_%": 2.8,
+  "settings": {
+    "sigma": 1.0,
+    "min_distance": 11
+  }
+}

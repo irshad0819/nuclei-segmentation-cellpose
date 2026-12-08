@@ -1,0 +1,30 @@
+# Output of 03_cellpose_pretrained.py when it was run. The test scores were re-measured later by
+# 04_compare.py, after the rule for including an image changed (true nuclei only), so the final
+# numbers are in results/comparison.csv and summary_cellpose_pretrained.json.
+running on: mps
+  diameter=auto    AP@0.5=0.899  (39 s)
+  diameter=17 px   AP@0.5=0.890  (20 s)
+  diameter=22 px   AP@0.5=0.895  (17 s)
+  diameter=27 px   AP@0.5=0.899  (14 s)
+  diameter=32 px   AP@0.5=0.896  (14 s)
+best on validation: diameter=auto (AP@0.5=0.899)
+{
+  "method": "cellpose_pretrained",
+  "images": 50,
+  "AP@0.5": 0.875,
+  "AP@0.75": 0.843,
+  "AP@0.9": 0.637,
+  "merges_per_image": 1.83,
+  "splits_per_image": 0.31,
+  "true_G2_%": 17.9,
+  "measured_G2_%": 17.9,
+  "G2_calls_that_are_merges_%": 2.1,
+  "true_G2_cells": 795,
+  "fake_G2_added_by_merges": 16,
+  "real_G2_lost_to_splits": 4,
+  "real_G2_lost_to_splits_%": 0.5,
+  "settings": {
+    "model": "nuclei",
+    "diameter": "auto"
+  }
+}

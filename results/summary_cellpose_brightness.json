@@ -1,0 +1,24 @@
+{
+  "method": "cellpose_brightness",
+  "images": 50,
+  "AP@0.5": 0.902,
+  "AP@0.75": 0.867,
+  "AP@0.9": 0.639,
+  "merges_per_image": 1.82,
+  "splits_per_image": 0.41,
+  "true_G2_%": 18.0,
+  "measured_G2_%": 18.2,
+  "G2_calls_that_are_merges_%": 1.9,
+  "true_G2_cells": 800,
+  "fake_G2_added_by_merges": 15,
+  "real_G2_lost_to_splits": 2,
+  "real_G2_lost_to_splits_%": 0.2,
+  "settings": {
+    "model": "nuclei",
+    "diameter": "auto",
+    "normalize_percentile": [
+      1,
+      99.9
+    ]
+  }
+}

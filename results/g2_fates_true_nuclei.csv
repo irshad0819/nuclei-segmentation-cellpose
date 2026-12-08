@@ -1,0 +1,9 @@
+,baseline,cellpose_pretrained,cellpose_brightness
+"found, measured as G2",707,736,760
+"found, measured too low",14,31,19
+"found, measured too high",4,0,3
+glued to a neighbour,52,9,9
+cut in two,22,4,2
+missed,0,18,5
+outline touches edge or too small,1,2,2
+TOTAL real G2 nuclei,800,800,800

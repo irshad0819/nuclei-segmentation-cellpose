@@ -1,0 +1,5 @@
+condition,missed G2 recovered (of 18),...now measured as G2,AP@0.5,AP@0.9,objects found,merges/image,G2 calls - real G2
+as before,0,0,0.875,0.637,4312,1.8,-29
+quality check off,12,7,0.864,0.613,4408,1.86,-13
+brightness to 99.99%,18,17,0.898,0.608,4408,1.49,3
+both,18,17,0.897,0.599,4419,1.49,3

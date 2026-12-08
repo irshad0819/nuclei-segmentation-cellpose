@@ -1,0 +1,7 @@
+,baseline,cellpose_pretrained,cellpose_brightness
+a real G2 nucleus,707,736,760
+a real nucleus measured too high,46,17,21
+2+ nuclei glued together,79,16,15
+"a piece or debris, no whole nucleus",0,0,0
+a nucleus cut by the image edge,2,2,2
+TOTAL G2 calls,834,771,798

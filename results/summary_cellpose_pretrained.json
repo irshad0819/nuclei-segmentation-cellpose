@@ -1,0 +1,20 @@
+{
+  "method": "cellpose_pretrained",
+  "images": 50,
+  "AP@0.5": 0.875,
+  "AP@0.75": 0.843,
+  "AP@0.9": 0.637,
+  "merges_per_image": 1.8,
+  "splits_per_image": 0.37,
+  "true_G2_%": 18.0,
+  "measured_G2_%": 17.9,
+  "G2_calls_that_are_merges_%": 2.1,
+  "true_G2_cells": 800,
+  "fake_G2_added_by_merges": 16,
+  "real_G2_lost_to_splits": 4,
+  "real_G2_lost_to_splits_%": 0.5,
+  "settings": {
+    "model": "nuclei",
+    "diameter": "auto"
+  }
+}
